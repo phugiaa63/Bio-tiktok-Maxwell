@@ -1,0 +1,13 @@
+{
+  "name": "maxwelldev-bio",
+  "version": "1.0.0",
+  "description": "TikTok Bio Link & Affiliate Page for Maxwell Dev",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.2.0"
+  }
+}
